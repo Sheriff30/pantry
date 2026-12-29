@@ -1,0 +1,165 @@
+{
+  "site": {
+    "name": "Pantry",
+    "description": "Six kitchens on one street, and a bicycle. Dinner, followed all the way to your door.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "orders": "My orders"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "empty": "The basket is empty.",
+    "tooLittle": "A bicycle won’t go out for less than $8.",
+    "tooMany": "That’s a lot of dinners in one hour. Try again in a while."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "street": "The street",
+    "orders": "My orders",
+    "basket": "Basket"
+  },
+  "home": {
+    "title": "One street. Six kitchens. Your door.",
+    "text": "They cook it when you ask for it, and a bicycle brings it while it’s hot.",
+    "go": "Walk down the street",
+    "street": "What are they cooking?",
+    "kinds": "Kinds of kitchen",
+    "all": "All of it"
+  },
+  "kind": {
+    "levant": "Falafel and grills",
+    "pizza": "Pizza",
+    "noodles": "Noodles",
+    "egyptian": "Koshari",
+    "curry": "Curry",
+    "bakery": "Bread and cake"
+  },
+  "kitchen": {
+    "minutes": "right away | one minute | {count} minutes",
+    "fee": "{fee} to bring",
+    "menu": "The menu",
+    "green": "Only what has no meat or fish",
+    "isGreen": "no meat"
+  },
+  "basket": {
+    "more": "One more {name}",
+    "less": "One less {name}",
+    "count": "none | one in the basket | {count} in the basket",
+    "see": "nothing yet | one dish in the basket | {count} dishes in the basket",
+    "other": "Start again with this kitchen?",
+    "otherText": "One bicycle goes to one kitchen. Your basket has dishes from another, and they’d be taken out.",
+    "otherYes": "Start again",
+    "empty": "An empty basket",
+    "emptyText": "The street is that way, and somebody has just taken bread out of an oven.",
+    "from": "From"
+  },
+  "place": {
+    "title": "Where to?",
+    "name": "Name",
+    "address": "Address",
+    "note": "Anything the rider should know?",
+    "noteHint": "The bell that doesn’t work, the dog that does.",
+    "tip": "For the rider",
+    "noTip": "None",
+    "food": "Food",
+    "fee": "Bringing it",
+    "total": "Total",
+    "go": "Order it",
+    "least": "Add {more} more: a bicycle won’t go out for less than $8.",
+    "sample": "A sample street: no card is asked for, and sadly nothing will arrive."
+  },
+  "stage": {
+    "taken": "Taken",
+    "cooking": "Cooking",
+    "riding": "On the way",
+    "here": "At the door"
+  },
+  "follow": {
+    "taken": "{shop} has your order",
+    "cooking": "It’s on the stove",
+    "riding": "It’s on the bicycle",
+    "here": "That’s the doorbell",
+    "left": "Any moment now | About a minute | About {count} minutes",
+    "enjoy": "Eat it while it’s hot.",
+    "door": "You"
+  },
+  "order": {
+    "to": "Going to",
+    "what": "What’s in it",
+    "sample": "On this sample street a minute takes six seconds.",
+    "again": "The same again",
+    "rate": "How was it?",
+    "yours": "You said",
+    "stars": "none | one star | {count} stars",
+    "rated": "Thank you. We’ll tell the kitchen."
+  },
+  "orders": {
+    "empty": "No orders yet",
+    "emptyText": "When you order, you can follow it from the stove to your door here.",
+    "follow": "Where is it?"
+  },
+  "footer": {
+    "last": "Eat first. The washing-up can wait.",
+    "sample": "A sample street: the kitchens are invented, and so is the bicycle."
+  }
+}

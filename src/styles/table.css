@@ -1,0 +1,83 @@
+[dir='rtl'] .font-display {
+  font-weight: 900;
+}
+
+.awning {
+  /* Stripes, and the scallops that hang from them. */
+  --part: calc(100% / var(--stripes, 9));
+  height: 3.25rem;
+  background: repeating-linear-gradient(90deg, var(--shop) 0 var(--part), #fffaf0 var(--part) calc(2 * var(--part)));
+  mask:
+    radial-gradient(ellipse 50% 0.9rem at 50% calc(100% - 0.9rem), #000 98%, transparent) 0 0 / var(--part) 100%,
+    linear-gradient(#000 0 0) 0 0 / 100% calc(100% - 0.9rem) no-repeat;
+}
+
+.plate-spin {
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.group:hover .plate-spin,
+.group:focus-visible .plate-spin {
+  transform: rotate(40deg);
+}
+
+.bike {
+  transition: left 1s linear;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wheel {
+    animation: roll 0.9s linear infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  .steam {
+    animation: steam 2.4s ease-in-out infinite;
+    animation-delay: calc(var(--n) * -0.8s);
+  }
+
+  .landed {
+    animation: landed 0.7s cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+    animation-delay: calc(var(--n, 0) * 80ms);
+  }
+
+  .hop {
+    animation: hop 0.6s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes roll {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes steam {
+  from {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+
+  to {
+    transform: translateY(-14px);
+    opacity: 0;
+  }
+}
+
+@keyframes landed {
+  from {
+    transform: scale(0.4) rotate(-60deg);
+    opacity: 0;
+  }
+}
+
+@keyframes hop {
+  to {
+    transform: translateY(-3px);
+  }
+}
